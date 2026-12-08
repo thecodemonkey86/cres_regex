@@ -1,0 +1,12 @@
+# Test creslib.regex – Laufzeit.
+# Regel: RE-3
+# Erwartet: Exit-Code 2; Fehlerausgabe enthält "FailError"
+name: app
+version: 0.1.0
+type: executable
+main: src/main.cres
+sources:
+  - src
+dependencies:
+  - name: creslib.regex
+    path: ../../../../..

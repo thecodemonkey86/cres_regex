@@ -1,0 +1,12 @@
+using creslib.regex.Regex;
+
+class Use {
+public:
+    static i64 position(Regex r, string text) {
+        return r.find(text, 0).start(); // FEHLER
+    }
+}
+
+i32 main(string[] args) {
+    return 0;
+}

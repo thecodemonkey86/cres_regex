@@ -1,0 +1,11 @@
+# Test creslib.regex – muss übersetzt werden.
+# Regel: RE-1, RE-3, RE-4, R-16.7
+name: app
+version: 0.1.0
+type: executable
+main: src/main.cres
+sources:
+  - src
+dependencies:
+  - name: creslib.regex
+    path: ../../../../..

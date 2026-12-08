@@ -1,0 +1,14 @@
+# Test creslib.regex – Laufzeit.
+# Regel: RE-5, V-13.50
+# Erwartet: Ausgabe "false\nfalse\ntrue\n0\nfalse"; Exit-Code 0
+# Muster, bei denen ein zurücksetzender Automat exponentiell lange braucht; die Pike-VM
+# braucht Zeit proportional zu Programm mal Text. Die Messung steht im Implementierungsplan (M13).
+name: app
+version: 0.1.0
+type: executable
+main: src/main.cres
+sources:
+  - src
+dependencies:
+  - name: creslib.regex
+    path: ../../../../..

@@ -1,0 +1,11 @@
+using creslib.regex.Regex;
+using creslib.regex.Match;
+
+i32 main(string[] args) {
+    Match? m = Regex::compile("(?<word>\\w+)").find("hallo", 0);
+    if (m != null) {
+        print(m.named("word") ?? "null");
+        print(m.named("zahl") ?? "null");
+    }
+    return 0;
+}
